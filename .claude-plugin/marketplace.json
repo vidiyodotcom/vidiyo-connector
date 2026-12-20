@@ -1,0 +1,15 @@
+{
+  "name": "vidiyo",
+  "description": "Vidiyo's connector for free TV channels, shows and creators.",
+  "owner": {
+    "name": "Vidiyo",
+    "url": "https://vidiyo.com"
+  },
+  "plugins": [
+    {
+      "name": "vidiyo",
+      "source": "./",
+      "description": "Find what's on Vidiyo's free TV channels, keep a watchlist, and run your own channel."
+    }
+  ]
+}

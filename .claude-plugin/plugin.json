@@ -1,0 +1,22 @@
+{
+  "name": "vidiyo",
+  "version": "2.1.0",
+  "description": "Find what's on Vidiyo's free TV channels, keep a watchlist, and run your own channel.",
+  "author": {
+    "name": "Vidiyo",
+    "url": "https://vidiyo.com"
+  },
+  "homepage": "https://vidiyo.com/developers/connect",
+  "repository": "https://github.com/vidiyodotcom/vidiyo-connector",
+  "license": "MIT",
+  "keywords": [
+    "tv",
+    "streaming",
+    "fast",
+    "live",
+    "creators",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://vidiyo.com/privacy"
+}

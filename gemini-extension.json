@@ -1,0 +1,10 @@
+{
+  "name": "vidiyo",
+  "version": "2.1.0",
+  "description": "Find what's on Vidiyo's free TV channels, keep a watchlist, and run your own channel.",
+  "mcpServers": {
+    "vidiyo": {
+      "httpUrl": "https://mcp.vidiyo.com/mcp"
+    }
+  }
+}
